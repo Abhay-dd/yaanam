@@ -1,0 +1,2410 @@
+{
+  "site": {
+    "key": "site",
+    "settings": {
+      "siteName": "YAANAM ROUTES",
+      "tagline": "A Route to Remember",
+      "logo": "images/yaanam-routes-logo.png"
+    },
+    "contact": {
+      "phone1": "+91 86062 98816",
+      "phone2": "+91 82816 93923",
+      "whatsapp": "+91 8606298816",
+      "email": "hello@yaanamroutes.com",
+      "instagram": "https://www.instagram.com/yaanam.routes/"
+    },
+    "business": {
+      "legalName": "Yaanam Routes",
+      "description": "A Kerala-based travel agency and Destination Management Company creating experiential journeys around culture, food, heritage, nature and local life.",
+      "streetAddress": "",
+      "locality": "",
+      "region": "Kerala",
+      "postalCode": "",
+      "country": "IN",
+      "foundingYear": "",
+      "priceRange": "",
+      "areaServed": [
+        "India",
+        "Maldives"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/yaanam.routes/"
+      ]
+    },
+    "seo": {
+      "brandName": "Yaanam Routes",
+      "homeTitle": "Yaanam Routes | Experiential Journeys across India & the Maldives",
+      "homeDescription": "Yaanam Routes creates personalised, experiential journeys across Kerala, India and the Maldives.",
+      "destinationsTitle": "Destinations | Yaanam Routes",
+      "destinationsDescription": "Explore Yaanam Routes experiential destinations across the Maldives and India: Kerala, Kashmir, Goa, Maharashtra, Rajasthan, Agra and Delhi.",
+      "socialTitle": "YAANAM ROUTES | A Route to Remember",
+      "socialDescription": "Personalised, experiential journeys across India and the Maldives.",
+      "socialImage": "images/photos/maldives/hero.jpg",
+      "favicon": ""
+    },
+    "appearance": {
+      "accent": "#0B8F95",
+      "radius": 20,
+      "buttonRadius": 30,
+      "headerBlur": 12
+    },
+    "navigation": [
+      {
+        "label": "About",
+        "href": "index.html#about",
+        "enabled": true,
+        "style": ""
+      },
+      {
+        "label": "Destinations",
+        "href": "destinations.html",
+        "enabled": true,
+        "style": ""
+      },
+      {
+        "label": "Experiences",
+        "href": "index.html#experiences",
+        "enabled": true,
+        "style": ""
+      },
+      {
+        "label": "India",
+        "href": "destinations.html#india",
+        "enabled": true,
+        "style": ""
+      },
+      {
+        "label": "International",
+        "href": "destinations.html#international",
+        "enabled": true,
+        "style": ""
+      },
+      {
+        "label": "Plan Your Journey",
+        "href": "index.html#contact",
+        "enabled": true,
+        "style": "primary"
+      }
+    ],
+    "footer": {
+      "description": "A Kerala-based travel agency and Destination Management Company creating experiential journeys around culture, food, heritage, nature and local life.",
+      "copyright": "© Yaanam Routes. All rights reserved.",
+      "exploreLinks": [
+        {
+          "label": "Home",
+          "href": "index.html",
+          "enabled": true
+        },
+        {
+          "label": "Destinations",
+          "href": "destinations.html",
+          "enabled": true
+        },
+        {
+          "label": "Experiences",
+          "href": "index.html#experiences",
+          "enabled": true
+        },
+        {
+          "label": "Featured Journeys",
+          "href": "index.html#featured",
+          "enabled": true
+        },
+        {
+          "label": "Plan Your Journey",
+          "href": "index.html#contact",
+          "enabled": true
+        }
+      ],
+      "popularDestinations": [
+        {
+          "label": "Maldives",
+          "href": "destinations/maldives.html",
+          "enabled": true
+        },
+        {
+          "label": "Kerala",
+          "href": "destinations/kerala.html",
+          "enabled": true
+        },
+        {
+          "label": "Kashmir",
+          "href": "destinations/kashmir.html",
+          "enabled": true
+        },
+        {
+          "label": "Goa",
+          "href": "destinations/goa.html",
+          "enabled": true
+        },
+        {
+          "label": "Rajasthan",
+          "href": "destinations/rajasthan.html",
+          "enabled": true
+        },
+        {
+          "label": "Delhi",
+          "href": "destinations/delhi.html",
+          "enabled": true
+        }
+      ]
+    },
+    "homepage": {
+      "hero": {
+        "eyebrow": "Honeymoon · Experiential Travel · India + Maldives",
+        "title": "Travel beyond places.\nExperience the journey.",
+        "text": "Curated journeys shaped around culture, food, heritage, nature, local life and the moments you will remember long after you return.",
+        "primaryText": "Explore Destinations",
+        "primaryLink": "destinations.html",
+        "secondaryText": "Plan Your Journey",
+        "secondaryLink": "#contact",
+        "slides": [
+          "images/photos/maldives/hero.jpg",
+          "images/photos/kerala/hero.jpg",
+          "images/photos/kashmir/hero.jpg",
+          "images/photos/goa/hero.jpg",
+          "images/photos/rajasthan/hero.jpg"
+        ],
+        "interval": 5000
+      },
+      "valueStrip": [
+        {
+          "title": "Personalised Journeys",
+          "text": "Built around your travel style"
+        },
+        {
+          "title": "Experiential Travel",
+          "text": "Go beyond sightseeing"
+        },
+        {
+          "title": "Local Perspective",
+          "text": "Connect with place and people"
+        },
+        {
+          "title": "Thoughtful Planning",
+          "text": "From start to finish"
+        },
+        {
+          "title": "Your Journey, Your Way",
+          "text": "No two journeys are the same"
+        }
+      ],
+      "about": {
+        "tag": "A Route to Remember",
+        "title": "Not just trips. Meaningful journeys.",
+        "quote": "Travel differently. Feel more. Remember longer.",
+        "paragraphs": [
+          "Yaanam Routes is a Kerala-based travel agency and Destination Management Company creating personalised journeys across India and the Maldives.",
+          "We believe the best travel experiences happen when a destination is felt—not simply photographed. Our journeys bring together local culture, food, heritage, nature, communities and authentic experiences around what matters to each traveller."
+        ]
+      },
+      "why": {
+        "tag": "Why Yaanam Routes",
+        "title": "Travel with more meaning.",
+        "text": "Five things that shape every journey we create.",
+        "items": [
+          {
+            "title": "Personalised Journeys",
+            "text": "Every journey is shaped around your interests, pace and travel style."
+          },
+          {
+            "title": "Experiential Travel",
+            "text": "Go beyond sightseeing and discover the character of a destination."
+          },
+          {
+            "title": "Local Perspective",
+            "text": "Experience culture, food, traditions and everyday local life."
+          },
+          {
+            "title": "Thoughtful Planning",
+            "text": "From the first conversation to your return journey, every detail matters."
+          },
+          {
+            "title": "Your Journey, Your Way",
+            "text": "No two travellers need to experience a destination in exactly the same way."
+          }
+        ]
+      },
+      "featuredJourneys": {
+        "tag": "Featured Journeys",
+        "title": "Handpicked ways to experience a place.",
+        "text": "Starting points for journeys that can be personalised around you.",
+        "packageSlugs": [
+          "maldives-1",
+          "kerala-1",
+          "kashmir-1",
+          "rajasthan-1"
+        ]
+      },
+      "travellers": {
+        "tag": "Who Is This Journey For?",
+        "title": "Journeys for every kind of traveller.",
+        "items": [
+          {
+            "title": "Couples",
+            "text": "Romance & getaways"
+          },
+          {
+            "title": "Families",
+            "text": "Bond & explore"
+          },
+          {
+            "title": "Friends",
+            "text": "Discover together"
+          },
+          {
+            "title": "Solo Travellers",
+            "text": "Find your path"
+          },
+          {
+            "title": "Wellness Seekers",
+            "text": "Relax & rejuvenate"
+          }
+        ]
+      },
+      "customerJourneys": {
+        "tag": "Journeys with Yaanam Routes",
+        "title": "Real moments from our travellers.",
+        "text": "A growing collection of photographs and memories shared by guests who travelled with us.",
+        "photos": []
+      },
+      "testimonials": {
+        "tag": "Traveller Stories",
+        "title": "What our travellers remember.",
+        "items": []
+      },
+      "cta": {
+        "eyebrow": "Your Journey Starts Here",
+        "title": "Tell us where you want to go—and how you want to feel.",
+        "text": "Share your dates, interests and travel style. We’ll shape the route around you.",
+        "button": "Plan My Journey",
+        "link": "#contact",
+        "enabled": false
+      },
+      "planSection": {
+        "tag": "Plan Your Journey",
+        "title": "Tell us how you want to travel.",
+        "text": "Share a few details and we’ll help shape an experience-led journey around your interests, dates and travel style.",
+        "button": "Request My Journey",
+        "whatsappButton": "WhatsApp Us"
+      },
+      "faqs": []
+    }
+  },
+  "destinations": [
+    {
+      "name": "Agra",
+      "slug": "agra",
+      "region": "India",
+      "order": 0,
+      "published": true,
+      "hero": "images/photos/agra/hero.jpg",
+      "card": "images/photos/agra/card.jpg",
+      "identity": "Mughal Heritage & Timeless Romance",
+      "description": "Agra is anchored by the Taj Mahal, but its story extends into Mughal architecture, old-city life, marble craftsmanship, food and quieter heritage experiences. Discover the city with time to appreciate both its iconic landmarks and its living traditions.",
+      "experiences": [
+        {
+          "title": "Taj Mahal & Architecture",
+          "text": "Experience Agra’s iconic monument with time for its architecture, stories and atmosphere.",
+          "image": "images/photos/agra/experience-1.jpg"
+        },
+        {
+          "title": "Mughal Heritage",
+          "text": "Explore forts, gardens and the layers of history that shaped Agra.",
+          "image": "images/photos/agra/experience-2.jpg"
+        },
+        {
+          "title": "Local Arts & Crafts",
+          "text": "Discover marble inlay, crafts and artisan traditions rooted in the city.",
+          "image": "images/photos/agra/experience-3.jpg"
+        },
+        {
+          "title": "Old Agra & Local Life",
+          "text": "See the city beyond the landmark through streets, markets and everyday life.",
+          "image": "images/photos/agra/experience-4.jpg"
+        },
+        {
+          "title": "Culinary Experiences",
+          "text": "Explore regional flavours and local food traditions.",
+          "image": "images/photos/agra/experience-5.jpg"
+        },
+        {
+          "title": "Heritage Walks",
+          "text": "Experience Agra on foot through stories, architecture and neighbourhood character.",
+          "image": "images/photos/agra/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Taj Mahal",
+          "text": "Shah Jahan’s marble mausoleum, best seen at sunrise when the light softens across the riverside gardens.",
+          "image": "images/photos/agra/place-1.jpg"
+        },
+        {
+          "title": "Agra Fort",
+          "text": "A red-sandstone fortress of palaces and courtyards, with views along the Yamuna to the Taj.",
+          "image": "images/photos/agra/place-2.jpg"
+        },
+        {
+          "title": "Mehtab Bagh",
+          "text": "The Mughal “moonlight garden” across the river, the quietest place to watch the Taj at sunset.",
+          "image": "images/photos/agra/place-3.jpg"
+        },
+        {
+          "title": "Itmad-ud-Daulah",
+          "text": "The “Baby Taj”: a jewel-box tomb of inlaid marble that came before, and inspired, the Taj Mahal.",
+          "image": "images/photos/agra/place-4.jpg"
+        },
+        {
+          "title": "Old Agra",
+          "text": "Kinari Bazaar’s lanes of sweets, spices and petha shops, where the city’s everyday life unfolds.",
+          "image": "images/photos/agra/place-5.jpg"
+        },
+        {
+          "title": "Local Craft Workshops",
+          "text": "Meet the artisans who keep pietra dura marble inlay alive, a craft handed down since Mughal times.",
+          "image": "images/photos/agra/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Agra Heritage Trail",
+          "text": "A thoughtful introduction to Agra’s major heritage sites and local stories.",
+          "image": "images/photos/agra/journey-1.jpg"
+        },
+        {
+          "title": "Taj Mahal & Local Craft",
+          "text": "Combine the iconic monument with artisan and culinary experiences.",
+          "image": "images/photos/agra/journey-2.jpg"
+        },
+        {
+          "title": "Agra at a Slower Pace",
+          "text": "A relaxed heritage journey for couples, families or culture-focused travellers.",
+          "image": "images/photos/agra/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Delhi",
+      "slug": "delhi",
+      "region": "India",
+      "order": 1,
+      "published": true,
+      "hero": "images/photos/delhi/hero.jpg",
+      "card": "images/photos/delhi/card.jpg",
+      "identity": "History, Culture & Contemporary India",
+      "description": "Delhi is a city of layers, where ancient monuments, Mughal heritage, colonial avenues, bustling markets, neighbourhood food and contemporary culture meet. Experience the capital through its stories, flavours and everyday rhythms.",
+      "experiences": [
+        {
+          "title": "History & Heritage",
+          "text": "Discover the layers of Delhi through monuments, neighbourhoods and stories.",
+          "image": "images/photos/delhi/experience-1.jpg"
+        },
+        {
+          "title": "Mughal & Colonial Architecture",
+          "text": "Explore contrasting architectural eras across the capital.",
+          "image": "images/photos/delhi/experience-2.jpg"
+        },
+        {
+          "title": "Arts, Culture & Museums",
+          "text": "Connect with galleries, museums, performing arts and cultural spaces.",
+          "image": "images/photos/delhi/experience-3.jpg"
+        },
+        {
+          "title": "Food & Culinary Experiences",
+          "text": "Taste Delhi through street food, old neighbourhoods and regional cuisine.",
+          "image": "images/photos/delhi/experience-4.jpg"
+        },
+        {
+          "title": "Markets & Local Life",
+          "text": "Experience the energy of bazaars, crafts, shopping streets and local communities.",
+          "image": "images/photos/delhi/experience-5.jpg"
+        },
+        {
+          "title": "Modern Delhi",
+          "text": "Discover contemporary neighbourhoods, design, cafés and the city’s evolving culture.",
+          "image": "images/photos/delhi/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Old Delhi",
+          "text": "Chandni Chowk, Jama Masjid and centuries-old food lanes in the heart of Shahjahanabad.",
+          "image": "images/photos/delhi/place-1.jpg"
+        },
+        {
+          "title": "Humayun’s Tomb",
+          "text": "A garden tomb of red sandstone and marble, and the architectural forerunner of the Taj Mahal.",
+          "image": "images/photos/delhi/place-2.jpg"
+        },
+        {
+          "title": "Qutub Minar",
+          "text": "A 13th-century victory tower rising over ruins that trace Delhi’s earliest sultanates.",
+          "image": "images/photos/delhi/place-3.jpg"
+        },
+        {
+          "title": "India Gate & Central Delhi",
+          "text": "Lutyens’ grand avenues and the war memorial at India Gate, best seen in the evening light.",
+          "image": "images/photos/delhi/place-4.jpg"
+        },
+        {
+          "title": "Dilli Haat & Markets",
+          "text": "Crafts, textiles and regional food from across India, alongside markets like Janpath and Khan Market.",
+          "image": "images/photos/delhi/place-5.jpg"
+        },
+        {
+          "title": "New Delhi Neighbourhoods",
+          "text": "Hauz Khas, Lodhi Colony and Mehrauli: cafés, street art and ruins woven into daily city life.",
+          "image": "images/photos/delhi/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Delhi Heritage & Food",
+          "text": "A city journey combining monuments, neighbourhood food, markets and stories.",
+          "image": "images/photos/delhi/journey-1.jpg"
+        },
+        {
+          "title": "Old & New Delhi",
+          "text": "Experience the contrast between historic quarters and contemporary city life.",
+          "image": "images/photos/delhi/journey-2.jpg"
+        },
+        {
+          "title": "Delhi Culture Trail",
+          "text": "Explore museums, arts, architecture, food and local neighbourhoods.",
+          "image": "images/photos/delhi/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Goa",
+      "slug": "goa",
+      "region": "India",
+      "order": 2,
+      "published": true,
+      "hero": "images/photos/goa/hero.jpg",
+      "card": "images/photos/goa/card.jpg",
+      "identity": "Coastal Life, Culture & Slow Travel",
+      "description": "Goa is more than its beaches. Discover a layered destination of coastal landscapes, Portuguese-influenced heritage, local food, village life, arts and relaxed experiences that invite you to slow down and explore at your own pace.",
+      "experiences": [
+        {
+          "title": "Beaches & Coastal Life",
+          "text": "Explore beaches, fishing villages and the everyday rhythm of Goa’s coast.",
+          "image": "images/photos/goa/experience-1.jpg"
+        },
+        {
+          "title": "Heritage & Architecture",
+          "text": "Discover Portuguese-influenced neighbourhoods, churches, homes and historic quarters.",
+          "image": "images/photos/goa/experience-2.jpg"
+        },
+        {
+          "title": "Food & Culinary Experiences",
+          "text": "Experience Goan flavours through local kitchens, seafood and regional traditions.",
+          "image": "images/photos/goa/experience-3.jpg"
+        },
+        {
+          "title": "Arts & Local Traditions",
+          "text": "Connect with music, crafts, festivals and living cultural practices.",
+          "image": "images/photos/goa/experience-4.jpg"
+        },
+        {
+          "title": "Nature & Countryside",
+          "text": "Move beyond the coast into rivers, forests, plantations and quiet villages.",
+          "image": "images/photos/goa/experience-5.jpg"
+        },
+        {
+          "title": "Adventure & Water Sports",
+          "text": "Add kayaking, boating and selected water-based experiences to your journey.",
+          "image": "images/photos/goa/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Panaji & Fontainhas",
+          "text": "Colourful Portuguese-era houses, chapels and tavernas in Panaji’s Latin Quarter.",
+          "image": "images/photos/goa/place-1.jpg"
+        },
+        {
+          "title": "Old Goa",
+          "text": "UNESCO-listed churches and convents, including the Basilica of Bom Jesus.",
+          "image": "images/photos/goa/place-2.jpg"
+        },
+        {
+          "title": "South Goa Beaches",
+          "text": "Quieter stretches like Palolem, Agonda and Cola, suited to slow days by the sea.",
+          "image": "images/photos/goa/place-3.jpg"
+        },
+        {
+          "title": "North Goa Coast",
+          "text": "Beach shacks, clifftop forts and weekend markets from Candolim to Ashwem.",
+          "image": "images/photos/goa/place-4.jpg"
+        },
+        {
+          "title": "Goan Villages",
+          "text": "Ancestral mansions, paddy fields and village feasts that reveal Goa’s Indo-Portuguese heritage.",
+          "image": "images/photos/goa/place-5.jpg"
+        },
+        {
+          "title": "Spice Plantations",
+          "text": "Guided walks through cardamom, pepper and vanilla gardens, ending with a traditional Goan lunch.",
+          "image": "images/photos/goa/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Goa Coastal Experience",
+          "text": "A slower Goa journey blending beaches, food, heritage and local life.",
+          "image": "images/photos/goa/journey-1.jpg"
+        },
+        {
+          "title": "Goa Beyond the Beaches",
+          "text": "Explore heritage, villages, cuisine and nature beyond the conventional route.",
+          "image": "images/photos/goa/journey-2.jpg"
+        },
+        {
+          "title": "Goa Slow Escape",
+          "text": "A relaxed couple or family journey built around unhurried coastal experiences.",
+          "image": "images/photos/goa/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kashmir",
+      "slug": "kashmir",
+      "region": "India",
+      "order": 3,
+      "published": true,
+      "hero": "images/photos/kashmir/hero.jpg",
+      "card": "images/photos/kashmir/card.jpg",
+      "identity": "Mountains, Seasons & Local Life",
+      "description": "Kashmir is a journey through dramatic Himalayan landscapes, peaceful lakes, changing seasons and deeply rooted local culture. Discover its valleys, crafts, food and outdoor experiences at a pace that leaves room to appreciate the place beyond its postcard views.",
+      "experiences": [
+        {
+          "title": "Himalayan Nature",
+          "text": "Explore valleys, alpine landscapes, lakes and mountain viewpoints beyond the usual stops.",
+          "image": "images/photos/kashmir/experience-1.jpg"
+        },
+        {
+          "title": "Lakes & Valleys",
+          "text": "Experience serene waters, meadows and valley life at a slower pace.",
+          "image": "images/photos/kashmir/experience-2.jpg"
+        },
+        {
+          "title": "Winter & Snow",
+          "text": "Discover Kashmir’s winter landscapes through snow experiences and seasonal journeys.",
+          "image": "images/photos/kashmir/experience-3.jpg"
+        },
+        {
+          "title": "Local Culture & Crafts",
+          "text": "Meet the traditions behind Kashmiri crafts, food and hospitality.",
+          "image": "images/photos/kashmir/experience-4.jpg"
+        },
+        {
+          "title": "Adventure & Outdoors",
+          "text": "Add trekking, boating, scenic drives and outdoor experiences to your route.",
+          "image": "images/photos/kashmir/experience-5.jpg"
+        },
+        {
+          "title": "Food & Hospitality",
+          "text": "Taste regional flavours and experience the warmth of Kashmiri homes and kitchens.",
+          "image": "images/photos/kashmir/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Srinagar & Dal Lake",
+          "text": "Houseboats, shikara rides and floating markets on the valley’s most famous lake.",
+          "image": "images/photos/kashmir/place-1.jpg"
+        },
+        {
+          "title": "Gulmarg",
+          "text": "An alpine meadow that turns to snowfields in winter, reached by one of Asia’s highest gondolas.",
+          "image": "images/photos/kashmir/place-2.jpg"
+        },
+        {
+          "title": "Pahalgam",
+          "text": "Pine forests and the Lidder River, a base for valley walks and gentle treks.",
+          "image": "images/photos/kashmir/place-3.jpg"
+        },
+        {
+          "title": "Sonamarg",
+          "text": "The “meadow of gold”: glaciers, high pastures and Himalayan views on the road towards Ladakh.",
+          "image": "images/photos/kashmir/place-4.jpg"
+        },
+        {
+          "title": "Gurez Valley",
+          "text": "A remote valley of wooden villages and river views with its own distinct culture, open in the warmer months.",
+          "image": "images/photos/kashmir/place-5.jpg"
+        },
+        {
+          "title": "Old Srinagar",
+          "text": "Shrines, wooden mosques and workshops for papier-mâché, carpets and Pashmina.",
+          "image": "images/photos/kashmir/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Kashmir in Every Season",
+          "text": "A flexible route designed around the landscapes and experiences that make each season distinctive.",
+          "image": "images/photos/kashmir/journey-1.jpg"
+        },
+        {
+          "title": "Kashmir Valley & Local Life",
+          "text": "Combine lakes, valleys, crafts, food and meaningful local experiences.",
+          "image": "images/photos/kashmir/journey-2.jpg"
+        },
+        {
+          "title": "Kashmir Winter Escape",
+          "text": "A seasonal journey focused on snow, mountain scenery, cosy stays and winter experiences.",
+          "image": "images/photos/kashmir/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kerala",
+      "slug": "kerala",
+      "region": "India",
+      "order": 4,
+      "published": true,
+      "hero": "images/photos/kerala/hero.jpg",
+      "card": "images/photos/kerala/card.jpg",
+      "identity": "Nature, Culture & Wellbeing",
+      "description": "From tranquil backwaters and mist-covered hills to tropical forests and serene beaches, Kerala brings together remarkable landscapes, wildlife and living traditions. Experience Ayurveda and wellness, distinctive art forms, local food and the slower rhythms of village and coastal life.",
+      "experiences": [
+        {
+          "title": "Wellness & Ayurveda",
+          "text": "Discover Kerala’s wellness traditions through Ayurveda, rejuvenation and mindful stays.",
+          "image": "images/photos/kerala/experience-1.jpg"
+        },
+        {
+          "title": "Traditions & Art",
+          "text": "Connect with Kerala through performing arts, crafts, festivals and enduring local traditions.",
+          "image": "images/photos/kerala/experience-2.jpg"
+        },
+        {
+          "title": "Nature & Wildlife",
+          "text": "Explore forests, mountains, wetlands and diverse wildlife across Kerala’s varied landscapes.",
+          "image": "images/photos/kerala/experience-3.jpg"
+        },
+        {
+          "title": "Backwaters & Slow Travel",
+          "text": "Experience waterways, village life and peaceful journeys shaped around the backwaters.",
+          "image": "images/photos/kerala/experience-4.jpg"
+        },
+        {
+          "title": "Hills & Plantations",
+          "text": "Travel through cool highlands, tea country, spice plantations and scenic mountain landscapes.",
+          "image": "images/photos/kerala/experience-5.jpg"
+        },
+        {
+          "title": "Beaches & Coastal Life",
+          "text": "Discover beaches, fishing communities, seafood and everyday coastal life.",
+          "image": "images/photos/kerala/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Munnar",
+          "text": "Rolling tea estates, misty hills and cool mornings high in the Western Ghats.",
+          "image": "images/photos/kerala/place-1.jpg"
+        },
+        {
+          "title": "Fort Kochi",
+          "text": "Chinese fishing nets, colonial streets, spice warehouses and a thriving art scene.",
+          "image": "images/photos/kerala/place-2.jpg"
+        },
+        {
+          "title": "Wayanad",
+          "text": "Forests, waterfalls and tribal heritage in Kerala’s green northern highlands.",
+          "image": "images/photos/kerala/place-3.jpg"
+        },
+        {
+          "title": "Thekkady",
+          "text": "Periyar’s wildlife reserve, spice gardens and bamboo rafting on the lake.",
+          "image": "images/photos/kerala/place-4.jpg"
+        },
+        {
+          "title": "Alappuzha & Kumarakom",
+          "text": "Houseboat days on the backwaters, drifting past paddy fields and village life.",
+          "image": "images/photos/kerala/place-5.jpg"
+        },
+        {
+          "title": "Varkala & the Coast",
+          "text": "Red cliffs above the Arabian Sea, with quiet beaches, yoga and Ayurveda retreats.",
+          "image": "images/photos/kerala/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Kerala Wellness Escape",
+          "text": "A restorative journey combining Ayurveda, nature, slow travel and carefully chosen local experiences.",
+          "image": "images/photos/kerala/journey-1.jpg"
+        },
+        {
+          "title": "Kerala Culture & Nature",
+          "text": "A route through art, heritage, wildlife and landscapes with time to connect with local life.",
+          "image": "images/photos/kerala/journey-2.jpg"
+        },
+        {
+          "title": "Kerala Backwaters & Hills",
+          "text": "A balanced journey linking tea country, backwaters, village experiences and the coast.",
+          "image": "images/photos/kerala/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Maharashtra",
+      "slug": "maharashtra",
+      "region": "India",
+      "order": 5,
+      "published": true,
+      "hero": "images/photos/maharashtra/hero.jpg",
+      "card": "images/photos/maharashtra/card.jpg",
+      "identity": "Heritage, Cities & Nature",
+      "description": "Maharashtra brings together the energy of Mumbai, remarkable historic sites, ancient cave traditions, mountain landscapes and the Konkan coast. Build a journey that moves between urban stories, heritage, nature, food and local life.",
+      "experiences": [
+        {
+          "title": "Mumbai Stories",
+          "text": "Experience the city through neighbourhoods, architecture, food, markets and everyday energy.",
+          "image": "images/photos/maharashtra/experience-1.jpg"
+        },
+        {
+          "title": "Forts & Deccan Heritage",
+          "text": "Discover hill forts and the landscapes that shaped Maharashtra’s history.",
+          "image": "images/photos/maharashtra/experience-2.jpg"
+        },
+        {
+          "title": "Caves & Ancient Art",
+          "text": "Explore remarkable rock-cut heritage and the stories behind ancient sites.",
+          "image": "images/photos/maharashtra/experience-3.jpg"
+        },
+        {
+          "title": "Nature & Wildlife",
+          "text": "Travel into the Western Ghats, forests and scenic mountain landscapes.",
+          "image": "images/photos/maharashtra/experience-4.jpg"
+        },
+        {
+          "title": "Konkan Coast",
+          "text": "Slow down by the coast through beaches, villages, seafood and local life.",
+          "image": "images/photos/maharashtra/experience-5.jpg"
+        },
+        {
+          "title": "Food & Local Culture",
+          "text": "Discover regional flavours, markets and the culinary character of Maharashtra.",
+          "image": "images/photos/maharashtra/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Mumbai",
+          "text": "Art Deco and Gothic architecture, the Gateway of India and some of India’s best street food.",
+          "image": "images/photos/maharashtra/place-1.jpg"
+        },
+        {
+          "title": "Lonavala & Khandala",
+          "text": "Green ghats, waterfalls and viewpoints, at their best during and after the monsoon.",
+          "image": "images/photos/maharashtra/place-2.jpg"
+        },
+        {
+          "title": "Ajanta & Ellora",
+          "text": "UNESCO-listed caves carved from rock, with Buddhist murals and the monumental Kailasa temple.",
+          "image": "images/photos/maharashtra/place-3.jpg"
+        },
+        {
+          "title": "Mahabaleshwar",
+          "text": "Strawberry farms, forest viewpoints and cool air in the Sahyadri hills.",
+          "image": "images/photos/maharashtra/place-4.jpg"
+        },
+        {
+          "title": "Raigad & Hill Forts",
+          "text": "Clifftop forts that tell the story of Chhatrapati Shivaji Maharaj and the Maratha empire.",
+          "image": "images/photos/maharashtra/place-5.jpg"
+        },
+        {
+          "title": "Konkan Coast",
+          "text": "Fishing villages, quiet beaches and coconut-and-kokum cooking along the western coast.",
+          "image": "images/photos/maharashtra/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Mumbai & Heritage Stories",
+          "text": "A city-focused journey combining architecture, food, markets and heritage.",
+          "image": "images/photos/maharashtra/journey-1.jpg"
+        },
+        {
+          "title": "Maharashtra Forts & Nature",
+          "text": "Link hill forts, mountain landscapes and local experiences.",
+          "image": "images/photos/maharashtra/journey-2.jpg"
+        },
+        {
+          "title": "Konkan Slow Journey",
+          "text": "A coastal escape centred on villages, food, beaches and unhurried travel.",
+          "image": "images/photos/maharashtra/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Maldives",
+      "slug": "maldives",
+      "region": "International",
+      "order": 6,
+      "published": true,
+      "hero": "images/photos/maldives/hero.jpg",
+      "card": "images/photos/maldives/card.jpg",
+      "identity": "Honeymoon, Island Life & Ocean Experiences",
+      "description": "Discover the Maldives beyond a beautiful resort stay. Designed especially for couples, our journeys combine romance, island life and unforgettable ocean experiences—from private moments and sunset escapes to reef exploration, local culture and time to simply slow down together.",
+      "experiences": [
+        {
+          "title": "Honeymoon & Romance",
+          "text": "Private moments, romantic stays, sunset experiences and thoughtful time together.",
+          "image": "images/photos/maldives/experience-1.jpg"
+        },
+        {
+          "title": "Island Life",
+          "text": "Discover local islands, beaches, lagoons and the slower rhythm of island living.",
+          "image": "images/photos/maldives/experience-2.jpg"
+        },
+        {
+          "title": "Ocean Experiences",
+          "text": "Snorkelling, diving, cruises and marine-life encounters shaped around your comfort level.",
+          "image": "images/photos/maldives/experience-3.jpg"
+        },
+        {
+          "title": "Sunset & Private Moments",
+          "text": "Create memorable evenings with sunset cruises, sandbank visits and private experiences.",
+          "image": "images/photos/maldives/experience-4.jpg"
+        },
+        {
+          "title": "Wellness & Rejuvenation",
+          "text": "Balance adventure with spa, wellness and relaxed island time.",
+          "image": "images/photos/maldives/experience-5.jpg"
+        },
+        {
+          "title": "Local Culture & Cuisine",
+          "text": "Go beyond the resort to discover Maldivian food, traditions and island communities.",
+          "image": "images/photos/maldives/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Private Island Resorts",
+          "text": "One-island resorts with overwater villas, private decks and the lagoon at your doorstep.",
+          "image": "images/photos/maldives/place-1.jpg"
+        },
+        {
+          "title": "Local Islands",
+          "text": "Guesthouse islands such as Maafushi and Thulusdhoo, for a closer look at Maldivian life.",
+          "image": "images/photos/maldives/place-2.jpg"
+        },
+        {
+          "title": "Coral Reefs & Lagoons",
+          "text": "House reefs and lagoons for snorkelling with turtles, rays and reef fish.",
+          "image": "images/photos/maldives/place-3.jpg"
+        },
+        {
+          "title": "Sandbanks",
+          "text": "Strips of white sand in the open ocean, for a private picnic or a quiet swim.",
+          "image": "images/photos/maldives/place-4.jpg"
+        },
+        {
+          "title": "Sunset Cruises",
+          "text": "Evenings on a traditional dhoni, often with dolphins alongside.",
+          "image": "images/photos/maldives/place-5.jpg"
+        },
+        {
+          "title": "Island Communities",
+          "text": "Village walks, local cafés and Maldivian food with the people who call the islands home.",
+          "image": "images/photos/maldives/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Romantic Maldives Escape",
+          "text": "A couple-focused journey combining an intimate island stay with curated romantic experiences.",
+          "image": "images/photos/maldives/journey-1.jpg"
+        },
+        {
+          "title": "Ocean & Romance",
+          "text": "A honeymoon built around the sea, with reef exploration, cruises and private moments.",
+          "image": "images/photos/maldives/journey-2.jpg"
+        },
+        {
+          "title": "Maldives Beyond the Resort",
+          "text": "A more immersive journey combining resort comfort with local island and cultural experiences.",
+          "image": "images/photos/maldives/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Rajasthan",
+      "slug": "rajasthan",
+      "region": "India",
+      "order": 7,
+      "published": true,
+      "hero": "images/photos/rajasthan/hero.jpg",
+      "card": "images/photos/rajasthan/card.jpg",
+      "identity": "Royal Heritage & Living Traditions",
+      "description": "Rajasthan invites you beyond grand forts and palaces into a living world of desert landscapes, royal heritage, folk traditions, crafts, regional food and warm community life. Travel through its cities and villages with time to experience the stories behind the landmarks.",
+      "experiences": [
+        {
+          "title": "Royal Heritage",
+          "text": "Explore forts, palaces and the stories of Rajasthan’s royal past.",
+          "image": "images/photos/rajasthan/experience-1.jpg"
+        },
+        {
+          "title": "Forts & Palaces",
+          "text": "Go beyond photographs with thoughtful heritage experiences and local context.",
+          "image": "images/photos/rajasthan/experience-2.jpg"
+        },
+        {
+          "title": "Desert Experiences",
+          "text": "Experience the Thar through dunes, sunsets, village life and desert landscapes.",
+          "image": "images/photos/rajasthan/experience-3.jpg"
+        },
+        {
+          "title": "Folk Arts & Crafts",
+          "text": "Discover music, textiles, painting, pottery and living artisan traditions.",
+          "image": "images/photos/rajasthan/experience-4.jpg"
+        },
+        {
+          "title": "Local Cuisine",
+          "text": "Taste regional food through markets, kitchens and curated dining experiences.",
+          "image": "images/photos/rajasthan/experience-5.jpg"
+        },
+        {
+          "title": "Village & Community Life",
+          "text": "Slow down and connect with rural landscapes, traditions and local hospitality.",
+          "image": "images/photos/rajasthan/experience-6.jpg"
+        }
+      ],
+      "places": [
+        {
+          "title": "Jaipur",
+          "text": "The Pink City: Amber Fort, the City Palace and bazaars full of block prints and gems.",
+          "image": "images/photos/rajasthan/place-1.jpg"
+        },
+        {
+          "title": "Jodhpur",
+          "text": "Mehrangarh Fort towering over the blue houses of the old city.",
+          "image": "images/photos/rajasthan/place-2.jpg"
+        },
+        {
+          "title": "Udaipur",
+          "text": "Lake palaces, havelis and ghats in Rajasthan’s most romantic city.",
+          "image": "images/photos/rajasthan/place-3.jpg"
+        },
+        {
+          "title": "Jaisalmer",
+          "text": "A living golden fort on the edge of the Thar, with havelis and desert camps nearby.",
+          "image": "images/photos/rajasthan/place-4.jpg"
+        },
+        {
+          "title": "Pushkar",
+          "text": "A sacred lake town of ghats and temples, home each November to the camel fair.",
+          "image": "images/photos/rajasthan/place-5.jpg"
+        },
+        {
+          "title": "Rural Rajasthan",
+          "text": "Village stays, craft traditions and stepwells away from the main touring circuit.",
+          "image": "images/photos/rajasthan/place-6.jpg"
+        }
+      ],
+      "journeys": [
+        {
+          "title": "Rajasthan Heritage Journey",
+          "text": "A curated route through royal heritage, local culture, food and landscapes.",
+          "image": "images/photos/rajasthan/journey-1.jpg"
+        },
+        {
+          "title": "Desert & Living Traditions",
+          "text": "Combine the Thar with folk arts, villages, crafts and meaningful encounters.",
+          "image": "images/photos/rajasthan/journey-2.jpg"
+        },
+        {
+          "title": "Royal Rajasthan Escape",
+          "text": "A slower premium journey focused on heritage, hospitality and distinctive experiences.",
+          "image": "images/photos/rajasthan/journey-3.jpg"
+        }
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    }
+  ],
+  "packages": [
+    {
+      "name": "Agra Heritage Escape",
+      "slug": "agra-1",
+      "destinationSlug": "agra",
+      "order": 0,
+      "published": true,
+      "duration": "2 Days / 1 Night",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/agra-1.jpg",
+      "summary": "A short, unhurried introduction to Agra: the Taj Mahal at sunrise, Agra Fort and the Old City’s food and craft.",
+      "cardText": "",
+      "overview": "Designed for travellers who want Agra’s icons without the rush. See the Taj Mahal in the soft early light, explore the riverside Agra Fort and spend an evening in Old Agra’s markets. Easily combined with Delhi or Jaipur.",
+      "highlights": [
+        "Taj Mahal at sunrise",
+        "Agra Fort and the Yamuna riverfront",
+        "Sunset view of the Taj from Mehtab Bagh",
+        "Old Agra food walk",
+        "Marble inlay workshop visit"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival, Agra Fort, sunset at Mehtab Bagh and an Old Agra food walk"
+        },
+        {
+          "day": "Day 2",
+          "text": "Taj Mahal at sunrise, a marble inlay workshop and departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Agra & Beyond",
+      "slug": "agra-2",
+      "destinationSlug": "agra",
+      "order": 1,
+      "published": true,
+      "duration": "3 Days / 2 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/agra-2.jpg",
+      "summary": "Agra’s Mughal monuments at a gentler pace, with a day for Fatehpur Sikri and the city’s craft traditions.",
+      "cardText": "",
+      "overview": "Two nights let you see Agra properly: the Taj Mahal at its quietest, the lesser-known Itmad-ud-Daulah and the abandoned Mughal capital of Fatehpur Sikri. Time with local artisans and cooks adds the city’s living stories.",
+      "highlights": [
+        "Taj Mahal at sunrise",
+        "Itmad-ud-Daulah, the “Baby Taj”",
+        "Fatehpur Sikri",
+        "Marble inlay workshop",
+        "Old Agra food walk"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival, Agra Fort and an evening food walk in Old Agra"
+        },
+        {
+          "day": "Day 2",
+          "text": "Taj Mahal at sunrise, Itmad-ud-Daulah, marble craft and sunset at Mehtab Bagh"
+        },
+        {
+          "day": "Day 3",
+          "text": "Fatehpur Sikri on the way out, then departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Delhi Heritage & Food",
+      "slug": "delhi-1",
+      "destinationSlug": "delhi",
+      "order": 2,
+      "published": true,
+      "duration": "3 Days / 2 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/delhi-1.jpg",
+      "summary": "Delhi through its monuments and its kitchens: Old Delhi’s lanes, Mughal tombs and the city’s neighbourhood food.",
+      "cardText": "",
+      "overview": "A compact city journey that balances heritage with flavour. Walk Old Delhi with a local guide, explore Humayun’s Tomb and Qutub Minar, and taste your way through the capital’s markets and favourite eateries.",
+      "highlights": [
+        "Old Delhi heritage and food walk",
+        "Humayun’s Tomb and Qutub Minar",
+        "Evening at India Gate",
+        "Crafts and food at Dilli Haat",
+        "Delhi street food tastings"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and an evening introduction to New Delhi and India Gate"
+        },
+        {
+          "day": "Day 2",
+          "text": "Old Delhi: Jama Masjid, Chandni Chowk and a guided food walk"
+        },
+        {
+          "day": "Day 3",
+          "text": "Humayun’s Tomb and Qutub Minar, then departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Delhi Beyond the Monuments",
+      "slug": "delhi-2",
+      "destinationSlug": "delhi",
+      "order": 3,
+      "published": true,
+      "duration": "5 Days / 4 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/delhi-2.jpg",
+      "summary": "A deeper look at India’s capital: heritage, museums, arts, markets and the neighbourhoods where Delhi really lives.",
+      "cardText": "",
+      "overview": "Five days give you the city beyond the checklist. Alongside Old Delhi and the great Mughal tombs, spend time in museums and galleries, among the ruins and cafés of Mehrauli and Hauz Khas, and in the markets where Delhi shops and eats.",
+      "highlights": [
+        "Old Delhi heritage and food walk",
+        "Humayun’s Tomb, Qutub Minar and Mehrauli",
+        "National Museum and Delhi’s art scene",
+        "Lodhi Colony street art and Hauz Khas",
+        "Crafts and food at Dilli Haat"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and an evening at India Gate and Central Delhi"
+        },
+        {
+          "day": "Day 2",
+          "text": "Old Delhi: Jama Masjid, Chandni Chowk and a guided food walk"
+        },
+        {
+          "day": "Day 3",
+          "text": "Humayun’s Tomb, Lodhi Gardens and Lodhi Colony street art"
+        },
+        {
+          "day": "Day 4",
+          "text": "Qutub Minar, Mehrauli and Hauz Khas, with markets in the evening"
+        },
+        {
+          "day": "Day 5",
+          "text": "A museum morning, then departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Goa Beach & Culture",
+      "slug": "goa-1",
+      "destinationSlug": "goa",
+      "order": 4,
+      "published": true,
+      "duration": "4 Days / 3 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/goa-1.jpg",
+      "summary": "Beaches, Portuguese-era heritage and Goan food in one relaxed journey.",
+      "cardText": "",
+      "overview": "Goa’s best-known coast and its quieter heritage side, in balance. Explore the churches of Old Goa and Panaji’s Latin Quarter, eat at family-run restaurants and leave time for slow afternoons by the sea.",
+      "highlights": [
+        "Old Goa’s UNESCO-listed churches",
+        "Fontainhas Latin Quarter walk",
+        "Goan food at local restaurants",
+        "South Goa beaches",
+        "Sunsets by the sea"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and sunset on the coast"
+        },
+        {
+          "day": "Day 2",
+          "text": "Old Goa churches and a walk through Fontainhas in Panaji"
+        },
+        {
+          "day": "Day 3",
+          "text": "South Goa beaches and a slow coastal day"
+        },
+        {
+          "day": "Day 4",
+          "text": "A morning market visit, then departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Goa Beyond the Beaches",
+      "slug": "goa-2",
+      "destinationSlug": "goa",
+      "order": 5,
+      "published": true,
+      "duration": "6 Days / 5 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/goa-2.jpg",
+      "summary": "Goa’s villages, spice farms, heritage homes and kitchens, with beach time woven in.",
+      "cardText": "",
+      "overview": "For travellers who want the Goa most visitors miss. Visit ancestral mansions and village chapels, walk a spice plantation, cook with a Goan family and spend unhurried days on both the north and south coasts.",
+      "highlights": [
+        "Heritage homes and village life",
+        "Spice plantation walk and lunch",
+        "Old Goa and Fontainhas",
+        "Goan cooking experience",
+        "North and South Goa coastlines"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and a slow evening on the coast"
+        },
+        {
+          "day": "Day 2",
+          "text": "Old Goa churches and Panaji’s Latin Quarter"
+        },
+        {
+          "day": "Day 3",
+          "text": "Spice plantation walk and lunch in the hinterland"
+        },
+        {
+          "day": "Day 4",
+          "text": "Village heritage homes and a Goan cooking experience"
+        },
+        {
+          "day": "Day 5",
+          "text": "South Goa beaches at an easy pace"
+        },
+        {
+          "day": "Day 6",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kashmir Valley Essentials",
+      "slug": "kashmir-1",
+      "destinationSlug": "kashmir",
+      "order": 6,
+      "published": true,
+      "duration": "5 Days / 4 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/kashmir-1.jpg",
+      "summary": "Srinagar’s lakes and gardens, with days in the meadows of Gulmarg and the valleys of Pahalgam.",
+      "cardText": "",
+      "overview": "The classic Kashmir route, planned around the season. Stay on or near Dal Lake, ride a shikara at dawn, explore the Mughal gardens and spend days in the meadows of Gulmarg and the river valleys of Pahalgam.",
+      "highlights": [
+        "Shikara ride on Dal Lake",
+        "Mughal gardens of Srinagar",
+        "Gulmarg gondola (seasonal)",
+        "Pahalgam and the Lidder valley",
+        "Houseboat stay option"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival in Srinagar and an evening shikara ride"
+        },
+        {
+          "day": "Day 2",
+          "text": "Mughal gardens, Old Srinagar and local crafts"
+        },
+        {
+          "day": "Day 3",
+          "text": "Day in Gulmarg: meadows and seasonal experiences"
+        },
+        {
+          "day": "Day 4",
+          "text": "Day in Pahalgam: valley and nature"
+        },
+        {
+          "day": "Day 5",
+          "text": "Departure from Srinagar"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kashmir Immersive Escape",
+      "slug": "kashmir-2",
+      "destinationSlug": "kashmir",
+      "order": 7,
+      "published": true,
+      "duration": "7 Days / 6 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/kashmir-2.jpg",
+      "summary": "A fuller Kashmir journey across Srinagar, Gulmarg, Pahalgam and Sonamarg, with time for local life.",
+      "cardText": "",
+      "overview": "Seven days let Kashmir unfold slowly. Alongside the lakes and meadows, spend time in Old Srinagar’s craft workshops, stay overnight in Pahalgam and travel up to Sonamarg’s glaciers and high pastures.",
+      "highlights": [
+        "Houseboat night on Dal Lake",
+        "Old Srinagar crafts and Kashmiri cuisine",
+        "Gulmarg meadows and gondola (seasonal)",
+        "Overnight in Pahalgam",
+        "Sonamarg glacier views"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival in Srinagar"
+        },
+        {
+          "day": "Day 2",
+          "text": "Srinagar — Lake, Heritage & Local Flavours"
+        },
+        {
+          "day": "Day 3",
+          "text": "Gulmarg — Mountains & Seasonal Experiences"
+        },
+        {
+          "day": "Day 4",
+          "text": "Pahalgam — Valley & Nature"
+        },
+        {
+          "day": "Day 5",
+          "text": "Pahalgam to Srinagar — Local Experiences"
+        },
+        {
+          "day": "Day 6",
+          "text": "Sonmarg — Himalayan Scenery"
+        },
+        {
+          "day": "Day 7",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kashmir & Katra Journey",
+      "slug": "kashmir-3",
+      "destinationSlug": "kashmir",
+      "order": 8,
+      "published": true,
+      "duration": "8 Days / 7 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/kashmir-3.jpg",
+      "summary": "The Kashmir valley combined with Katra and the pilgrimage to Vaishno Devi.",
+      "cardText": "",
+      "overview": "Kashmir’s lakes and meadows, followed by Katra at the foot of the Trikuta hills for the Vaishno Devi yatra. Planned with flexible pacing and rest time around the pilgrimage.",
+      "highlights": [
+        "Shikara ride on Dal Lake",
+        "Gulmarg and Pahalgam",
+        "Sonamarg and Himalayan scenery",
+        "Katra and the Vaishno Devi yatra",
+        "Flexible pacing for the pilgrimage"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival in Srinagar"
+        },
+        {
+          "day": "Day 2",
+          "text": "Srinagar: lake, heritage and local flavours"
+        },
+        {
+          "day": "Day 3",
+          "text": "Gulmarg: mountains and seasonal experiences"
+        },
+        {
+          "day": "Day 4",
+          "text": "Pahalgam: valley and nature"
+        },
+        {
+          "day": "Day 5",
+          "text": "Sonamarg: Himalayan scenery"
+        },
+        {
+          "day": "Day 6",
+          "text": "Travel to Katra"
+        },
+        {
+          "day": "Day 7",
+          "text": "Vaishno Devi yatra"
+        },
+        {
+          "day": "Day 8",
+          "text": "Departure via Jammu"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kerala Immersive Journey",
+      "slug": "kerala-1",
+      "destinationSlug": "kerala",
+      "order": 9,
+      "published": true,
+      "duration": "7 Days / 6 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/kerala-1.jpg",
+      "summary": "Kerala’s hills, spice country, backwaters and coast in one balanced week.",
+      "cardText": "",
+      "overview": "A complete first journey through Kerala. Wake up among Munnar’s tea estates, walk the spice gardens of Thekkady, spend time on the backwaters and end among the heritage streets and food of Fort Kochi.",
+      "highlights": [
+        "Munnar tea estates",
+        "Thekkady spice gardens and Periyar",
+        "Backwater houseboat experience",
+        "Fort Kochi heritage and food",
+        "Kathakali or Kalaripayattu performance"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and settle into Kerala"
+        },
+        {
+          "day": "Day 2",
+          "text": "Munnar — tea landscapes and local flavours"
+        },
+        {
+          "day": "Day 3",
+          "text": "Spice country and nature"
+        },
+        {
+          "day": "Day 4",
+          "text": "Backwater life and village experiences"
+        },
+        {
+          "day": "Day 5",
+          "text": "Fort Kochi — heritage, food and coastal culture"
+        },
+        {
+          "day": "Day 6",
+          "text": "Slow day around local communities"
+        },
+        {
+          "day": "Day 7",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kerala Hills & Local Life",
+      "slug": "kerala-2",
+      "destinationSlug": "kerala",
+      "order": 10,
+      "published": true,
+      "duration": "5 Days / 4 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/kerala-2.jpg",
+      "summary": "Tea country, spice gardens and village life in Kerala’s hills, ending in Fort Kochi.",
+      "cardText": "",
+      "overview": "A shorter Kerala journey focused on the Western Ghats. Explore Munnar’s estates and viewpoints, take spice and forest walks in Thekkady, and finish with heritage and seafood in Fort Kochi.",
+      "highlights": [
+        "Munnar tea estate walk",
+        "Spice plantation visit in Thekkady",
+        "Periyar lake and forest",
+        "Village and farm experiences",
+        "Fort Kochi heritage walk"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival in Kochi and drive to Munnar"
+        },
+        {
+          "day": "Day 2",
+          "text": "Munnar: tea estates and viewpoints"
+        },
+        {
+          "day": "Day 3",
+          "text": "Thekkady: spice gardens and Periyar"
+        },
+        {
+          "day": "Day 4",
+          "text": "Fort Kochi: heritage, art and coastal food"
+        },
+        {
+          "day": "Day 5",
+          "text": "Departure from Kochi"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Kerala Slow Travel",
+      "slug": "kerala-3",
+      "destinationSlug": "kerala",
+      "order": 11,
+      "published": true,
+      "duration": "10 Days / 9 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/kerala-3.jpg",
+      "summary": "Ten unhurried days across Kerala’s hills, backwaters and coast, with time for Ayurveda and rest.",
+      "cardText": "",
+      "overview": "Kerala at the pace it is meant to be travelled: fewer moves and longer stays. Tea country, spice gardens, a night on the backwaters, village life in Kumarakom and slow days on the Varkala cliffs, with optional Ayurveda throughout.",
+      "highlights": [
+        "Munnar and Thekkady",
+        "Houseboat night and village time on the backwaters",
+        "Fort Kochi heritage and art",
+        "Varkala cliffs and beaches",
+        "Optional Ayurveda treatments"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival in Kochi and an evening in Fort Kochi"
+        },
+        {
+          "day": "Day 2",
+          "text": "Fort Kochi: heritage, art and food"
+        },
+        {
+          "day": "Day 3",
+          "text": "Drive to Munnar"
+        },
+        {
+          "day": "Day 4",
+          "text": "Munnar: tea estates and hill walks"
+        },
+        {
+          "day": "Day 5",
+          "text": "Thekkady: spice gardens and Periyar"
+        },
+        {
+          "day": "Day 6",
+          "text": "Backwaters: houseboat day and night"
+        },
+        {
+          "day": "Day 7",
+          "text": "Kumarakom: village life and slow time on the water"
+        },
+        {
+          "day": "Day 8",
+          "text": "Varkala: cliffs and coast"
+        },
+        {
+          "day": "Day 9",
+          "text": "Varkala: beach day or Ayurveda"
+        },
+        {
+          "day": "Day 10",
+          "text": "Departure from Thiruvananthapuram"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Mumbai & Caves",
+      "slug": "maharashtra-1",
+      "destinationSlug": "maharashtra",
+      "order": 12,
+      "published": true,
+      "duration": "5 Days / 4 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/maharashtra-1.jpg",
+      "summary": "Mumbai’s architecture and food, followed by the rock-cut caves of Ajanta and Ellora.",
+      "cardText": "",
+      "overview": "Two sides of Maharashtra in one journey. Explore Mumbai’s heritage districts and street food, then travel to Chhatrapati Sambhajinagar (Aurangabad) for the UNESCO-listed caves of Ajanta and Ellora.",
+      "highlights": [
+        "Gateway of India and Colaba heritage",
+        "Mumbai street food trail",
+        "Ellora’s Kailasa temple",
+        "Ajanta’s Buddhist murals",
+        "Daulatabad Fort"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Mumbai arrival and waterfront heritage"
+        },
+        {
+          "day": "Day 2",
+          "text": "Mumbai heritage districts and street food"
+        },
+        {
+          "day": "Day 3",
+          "text": "Travel to Chhatrapati Sambhajinagar and the Ellora caves"
+        },
+        {
+          "day": "Day 4",
+          "text": "Ajanta caves"
+        },
+        {
+          "day": "Day 5",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Maharashtra Explorer",
+      "slug": "maharashtra-2",
+      "destinationSlug": "maharashtra",
+      "order": 13,
+      "published": true,
+      "duration": "7 Days / 6 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/maharashtra-2.jpg",
+      "summary": "Mumbai, Ajanta and Ellora, the hills and the Konkan coast: Maharashtra’s full range in a week.",
+      "cardText": "",
+      "overview": "A broad journey from city to coast. Mumbai’s heritage and food, the great caves of Ajanta and Ellora, cool days in the Sahyadri hills and a slow finish in the fishing villages of the Konkan.",
+      "highlights": [
+        "Mumbai heritage and street food",
+        "Ajanta and Ellora caves",
+        "Sahyadri hill station stay",
+        "Konkan coast villages and seafood",
+        "Maratha hill forts"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Mumbai arrival and waterfront heritage"
+        },
+        {
+          "day": "Day 2",
+          "text": "Mumbai heritage and street food"
+        },
+        {
+          "day": "Day 3",
+          "text": "Travel to cave country"
+        },
+        {
+          "day": "Day 4",
+          "text": "Ajanta & Ellora — history and landscapes"
+        },
+        {
+          "day": "Day 5",
+          "text": "Hill escape and local produce"
+        },
+        {
+          "day": "Day 6",
+          "text": "Konkan coast"
+        },
+        {
+          "day": "Day 7",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Romantic Maldives Escape",
+      "slug": "maldives-1",
+      "destinationSlug": "maldives",
+      "order": 14,
+      "published": true,
+      "duration": "4 Days / 3 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/maldives-1.jpg",
+      "summary": "A short island escape for two: snorkelling, a sunset cruise and a private sandbank afternoon.",
+      "cardText": "",
+      "overview": "Three nights of sea and quiet. Transfer by speedboat, snorkel the reef, sail at sunset with dolphins and spend an afternoon on a sandbank. Stays range from local-island guesthouses to private island resorts.",
+      "highlights": [
+        "Speedboat transfer",
+        "Guided snorkelling",
+        "Sunset dolphin cruise",
+        "Private sandbank picnic",
+        "Romantic beach dinner"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and speedboat transfer"
+        },
+        {
+          "day": "Day 2",
+          "text": "Guided snorkelling and island time"
+        },
+        {
+          "day": "Day 3",
+          "text": "Sandbank picnic and a sunset dolphin cruise"
+        },
+        {
+          "day": "Day 4",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "3-star accommodation",
+        "Meals according to selected plan",
+        "Speedboat transfers",
+        "Guided snorkelling",
+        "Dolphin cruise",
+        "Local island experience",
+        "Fishing",
+        "Sunset BBQ",
+        "Underwater photography where applicable"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Maldives Ocean & Romance",
+      "slug": "maldives-2",
+      "destinationSlug": "maldives",
+      "order": 15,
+      "published": true,
+      "duration": "5 Days / 4 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/maldives-2.jpg",
+      "summary": "A honeymoon built around the ocean: reefs, dolphins, sandbanks and slow island days.",
+      "cardText": "",
+      "overview": "Four nights for couples who want more time on the water. Snorkel with turtles and reef fish, cruise at sunset, enjoy a beach barbecue and a sandbank adventure, then spend the rest of the time doing nothing at all.",
+      "highlights": [
+        "Guided reef snorkelling",
+        "Dolphin cruise and sunset fishing",
+        "Beach barbecue dinner",
+        "Sandbank or ocean adventure",
+        "Honeymoon touches on request"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Arrival and speedboat transfer to local island"
+        },
+        {
+          "day": "Day 2",
+          "text": "Guided snorkelling and island life"
+        },
+        {
+          "day": "Day 3",
+          "text": "Dolphin cruise, fishing and sunset BBQ"
+        },
+        {
+          "day": "Day 4",
+          "text": "Sandbank or ocean adventure"
+        },
+        {
+          "day": "Day 5",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "3-star accommodation",
+        "Meals according to selected plan",
+        "Speedboat transfers",
+        "Guided snorkelling",
+        "Dolphin cruise",
+        "Local island experience",
+        "Fishing",
+        "Sunset BBQ",
+        "Underwater photography where applicable"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Rajasthan Heritage Trail",
+      "slug": "rajasthan-1",
+      "destinationSlug": "rajasthan",
+      "order": 16,
+      "published": true,
+      "duration": "7 Days / 6 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/rajasthan-1.jpg",
+      "summary": "Jaipur, Pushkar, Jodhpur and Jaisalmer: Rajasthan’s forts, crafts and desert in one route.",
+      "cardText": "",
+      "overview": "A classic route through royal Rajasthan with time for its living culture. Explore Jaipur’s palaces and bazaars, meet artisans in Pushkar, climb to Mehrangarh in Jodhpur and end in the golden fort and dunes of Jaisalmer.",
+      "highlights": [
+        "Amber Fort and Jaipur’s bazaars",
+        "Pushkar lake and artisans",
+        "Mehrangarh Fort, Jodhpur",
+        "Jaisalmer’s living fort",
+        "Desert camp and folk music"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Jaipur arrival and old-city orientation"
+        },
+        {
+          "day": "Day 2",
+          "text": "Jaipur heritage and local food"
+        },
+        {
+          "day": "Day 3",
+          "text": "Pushkar and artisan encounters"
+        },
+        {
+          "day": "Day 4",
+          "text": "Jodhpur — blue city and living traditions"
+        },
+        {
+          "day": "Day 5",
+          "text": "Jaisalmer — fort and desert life"
+        },
+        {
+          "day": "Day 6",
+          "text": "Desert experience and folk culture"
+        },
+        {
+          "day": "Day 7",
+          "text": "Departure"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    },
+    {
+      "name": "Rajasthan Desert & Culture",
+      "slug": "rajasthan-2",
+      "destinationSlug": "rajasthan",
+      "order": 17,
+      "published": true,
+      "duration": "8 Days / 7 Nights",
+      "price": "Request a Quote",
+      "image": "images/photos/packages/rajasthan-2.jpg",
+      "summary": "Rajasthan’s desert life, folk arts and royal cities, ending among the lakes of Udaipur.",
+      "cardText": "",
+      "overview": "A longer journey that adds Udaipur’s lakes to the desert circuit. Folk performances, village visits and craft traditions run through every stop, from Jaipur to the dunes of Jaisalmer.",
+      "highlights": [
+        "Jaipur heritage and food",
+        "Village and artisan encounters",
+        "Jodhpur’s blue city",
+        "Night at a desert camp near Jaisalmer",
+        "Udaipur’s lakes and palaces"
+      ],
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "text": "Jaipur arrival and old-city orientation"
+        },
+        {
+          "day": "Day 2",
+          "text": "Jaipur heritage and local food"
+        },
+        {
+          "day": "Day 3",
+          "text": "Pushkar and artisan encounters"
+        },
+        {
+          "day": "Day 4",
+          "text": "Jodhpur: blue city and living traditions"
+        },
+        {
+          "day": "Day 5",
+          "text": "Jaisalmer: fort and desert life"
+        },
+        {
+          "day": "Day 6",
+          "text": "Desert experience and folk culture"
+        },
+        {
+          "day": "Day 7",
+          "text": "Travel to Udaipur: lakes and palaces"
+        },
+        {
+          "day": "Day 8",
+          "text": "Departure from Udaipur"
+        }
+      ],
+      "inclusions": [
+        "Accommodation as selected",
+        "Planned transfers",
+        "Listed experiences and activities",
+        "Local assistance",
+        "Itinerary planning"
+      ],
+      "exclusions": [],
+      "notes": [
+        "Final inclusions depend on the confirmed quotation.",
+        "Package price is not shown until current availability is checked.",
+        "Itinerary can be adjusted around interests, dates and travel style.",
+        "Activities are subject to season, weather and local operating conditions."
+      ],
+      "faqs": [],
+      "seo": {
+        "title": "",
+        "description": "",
+        "image": ""
+      }
+    }
+  ],
+  "images": [
+    "images/destinations/kerala.svg",
+    "images/photos/maldives/hero.jpg",
+    "images/photos/agra/card.jpg",
+    "images/photos/agra/experience-1.jpg",
+    "images/photos/agra/experience-2.jpg",
+    "images/photos/agra/experience-3.jpg",
+    "images/photos/agra/experience-4.jpg",
+    "images/photos/agra/experience-5.jpg",
+    "images/photos/agra/experience-6.jpg",
+    "images/photos/agra/hero.jpg",
+    "images/photos/agra/journey-1.jpg",
+    "images/photos/agra/journey-2.jpg",
+    "images/photos/agra/journey-3.jpg",
+    "images/photos/agra/place-1.jpg",
+    "images/photos/agra/place-2.jpg",
+    "images/photos/agra/place-3.jpg",
+    "images/photos/agra/place-4.jpg",
+    "images/photos/agra/place-5.jpg",
+    "images/photos/agra/place-6.jpg",
+    "images/photos/delhi/card.jpg",
+    "images/photos/delhi/experience-1.jpg",
+    "images/photos/delhi/experience-2.jpg",
+    "images/photos/delhi/experience-3.jpg",
+    "images/photos/delhi/experience-4.jpg",
+    "images/photos/delhi/experience-5.jpg",
+    "images/photos/delhi/experience-6.jpg",
+    "images/photos/delhi/hero.jpg",
+    "images/photos/delhi/journey-1.jpg",
+    "images/photos/delhi/journey-2.jpg",
+    "images/photos/delhi/journey-3.jpg",
+    "images/photos/delhi/place-1.jpg",
+    "images/photos/delhi/place-2.jpg",
+    "images/photos/delhi/place-3.jpg",
+    "images/photos/delhi/place-4.jpg",
+    "images/photos/delhi/place-5.jpg",
+    "images/photos/delhi/place-6.jpg",
+    "images/photos/goa/card.jpg",
+    "images/photos/goa/experience-1.jpg",
+    "images/photos/goa/experience-2.jpg",
+    "images/photos/goa/experience-3.jpg",
+    "images/photos/goa/experience-4.jpg",
+    "images/photos/goa/experience-5.jpg",
+    "images/photos/goa/experience-6.jpg",
+    "images/photos/goa/hero.jpg",
+    "images/photos/goa/journey-1.jpg",
+    "images/photos/goa/journey-2.jpg",
+    "images/photos/goa/journey-3.jpg",
+    "images/photos/goa/place-1.jpg",
+    "images/photos/goa/place-2.jpg",
+    "images/photos/goa/place-3.jpg",
+    "images/photos/goa/place-4.jpg",
+    "images/photos/goa/place-5.jpg",
+    "images/photos/goa/place-6.jpg",
+    "images/photos/kashmir/card.jpg",
+    "images/photos/kashmir/experience-1.jpg",
+    "images/photos/kashmir/experience-2.jpg",
+    "images/photos/kashmir/experience-3.jpg",
+    "images/photos/kashmir/experience-4.jpg",
+    "images/photos/kashmir/experience-5.jpg",
+    "images/photos/kashmir/experience-6.jpg",
+    "images/photos/kashmir/hero.jpg",
+    "images/photos/kashmir/journey-1.jpg",
+    "images/photos/kashmir/journey-2.jpg",
+    "images/photos/kashmir/journey-3.jpg",
+    "images/photos/kashmir/place-1.jpg",
+    "images/photos/kashmir/place-2.jpg",
+    "images/photos/kashmir/place-3.jpg",
+    "images/photos/kashmir/place-4.jpg",
+    "images/photos/kashmir/place-5.jpg",
+    "images/photos/kashmir/place-6.jpg",
+    "images/photos/kerala/card.jpg",
+    "images/photos/kerala/experience-1.jpg",
+    "images/photos/kerala/experience-2.jpg",
+    "images/photos/kerala/experience-3.jpg",
+    "images/photos/kerala/experience-4.jpg",
+    "images/photos/kerala/experience-5.jpg",
+    "images/photos/kerala/experience-6.jpg",
+    "images/photos/kerala/hero.jpg",
+    "images/photos/kerala/journey-1.jpg",
+    "images/photos/kerala/journey-2.jpg",
+    "images/photos/kerala/journey-3.jpg",
+    "images/photos/kerala/place-1.jpg",
+    "images/photos/kerala/place-2.jpg",
+    "images/photos/kerala/place-3.jpg",
+    "images/photos/kerala/place-4.jpg",
+    "images/photos/kerala/place-5.jpg",
+    "images/photos/kerala/place-6.jpg",
+    "images/photos/maharashtra/card.jpg",
+    "images/photos/maharashtra/experience-1.jpg",
+    "images/photos/maharashtra/experience-2.jpg",
+    "images/photos/maharashtra/experience-3.jpg",
+    "images/photos/maharashtra/experience-4.jpg",
+    "images/photos/maharashtra/experience-5.jpg",
+    "images/photos/maharashtra/experience-6.jpg",
+    "images/photos/maharashtra/hero.jpg",
+    "images/photos/maharashtra/journey-1.jpg",
+    "images/photos/maharashtra/journey-2.jpg",
+    "images/photos/maharashtra/journey-3.jpg",
+    "images/photos/maharashtra/place-1.jpg",
+    "images/photos/maharashtra/place-2.jpg",
+    "images/photos/maharashtra/place-3.jpg",
+    "images/photos/maharashtra/place-4.jpg",
+    "images/photos/maharashtra/place-5.jpg",
+    "images/photos/maharashtra/place-6.jpg",
+    "images/photos/maldives/card.jpg",
+    "images/photos/maldives/experience-1.jpg",
+    "images/photos/maldives/experience-2.jpg",
+    "images/photos/maldives/experience-3.jpg",
+    "images/photos/maldives/experience-4.jpg",
+    "images/photos/maldives/experience-5.jpg",
+    "images/photos/maldives/experience-6.jpg",
+    "images/photos/maldives/hero.jpg",
+    "images/photos/maldives/journey-1.jpg",
+    "images/photos/maldives/journey-2.jpg",
+    "images/photos/maldives/journey-3.jpg",
+    "images/photos/maldives/place-1.jpg",
+    "images/photos/maldives/place-2.jpg",
+    "images/photos/maldives/place-3.jpg",
+    "images/photos/maldives/place-4.jpg",
+    "images/photos/maldives/place-5.jpg",
+    "images/photos/maldives/place-6.jpg",
+    "images/photos/packages/agra-1.jpg",
+    "images/photos/packages/agra-2.jpg",
+    "images/photos/packages/delhi-1.jpg",
+    "images/photos/packages/delhi-2.jpg",
+    "images/photos/packages/goa-1.jpg",
+    "images/photos/packages/goa-2.jpg",
+    "images/photos/packages/kashmir-1.jpg",
+    "images/photos/packages/kashmir-2.jpg",
+    "images/photos/packages/kashmir-3.jpg",
+    "images/photos/packages/kerala-1.jpg",
+    "images/photos/packages/kerala-2.jpg",
+    "images/photos/packages/kerala-3.jpg",
+    "images/photos/packages/maharashtra-1.jpg",
+    "images/photos/packages/maharashtra-2.jpg",
+    "images/photos/packages/maldives-1.jpg",
+    "images/photos/packages/maldives-2.jpg",
+    "images/photos/packages/rajasthan-1.jpg",
+    "images/photos/packages/rajasthan-2.jpg",
+    "images/photos/rajasthan/card.jpg",
+    "images/photos/rajasthan/experience-1.jpg",
+    "images/photos/rajasthan/experience-2.jpg",
+    "images/photos/rajasthan/experience-3.jpg",
+    "images/photos/rajasthan/experience-4.jpg",
+    "images/photos/rajasthan/experience-5.jpg",
+    "images/photos/rajasthan/experience-6.jpg",
+    "images/photos/rajasthan/hero.jpg",
+    "images/photos/rajasthan/journey-1.jpg",
+    "images/photos/rajasthan/journey-2.jpg",
+    "images/photos/rajasthan/journey-3.jpg",
+    "images/photos/rajasthan/place-1.jpg",
+    "images/photos/rajasthan/place-2.jpg",
+    "images/photos/rajasthan/place-3.jpg",
+    "images/photos/rajasthan/place-4.jpg",
+    "images/photos/rajasthan/place-5.jpg",
+    "images/photos/rajasthan/place-6.jpg",
+    "images/yaanam-routes-logo.png",
+    "images/yaanam-routes-logo.svg"
+  ]
+}

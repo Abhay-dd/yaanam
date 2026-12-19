@@ -1,0 +1,105 @@
+/* Yaanam Routes: design refresh (loaded after /style.css).
+   Colour palette and section layout are unchanged: every colour below is an existing
+   --navy/--teal/--mint/--sand/--ink/--muted variable (or the original #1f9d65 WhatsApp green).
+   Delete the <link> to this file in server/views/layout.js to return to the original look. */
+
+/* ---------- Type scale & rhythm ---------- */
+:root{--space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-5:48px;--line:#e3eced;--shadow-soft:0 6px 18px rgba(7,59,76,.07)}
+body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{letter-spacing:-.015em;text-wrap:balance}
+p{text-wrap:pretty}
+.section{padding:clamp(64px,8vw,104px) 0}
+.section h2{font-size:clamp(32px,3.6vw,44px);line-height:1.12;font-weight:800}
+.section-head{max-width:680px;margin-bottom:clamp(32px,4vw,48px)}
+.section-head p{font-size:18px;line-height:1.6;max-width:62ch;margin:0}
+.section-head .tag{margin-bottom:14px}
+.tag{letter-spacing:.09em;font-size:11.5px;padding:6px 12px}
+.card p,.traveller p,.icon-card p{line-height:1.6}
+
+/* ---------- Hero ---------- */
+.hero-copy h1{letter-spacing:-.025em}
+.hero p{font-size:clamp(17px,1.6vw,20px);line-height:1.55;max-width:58ch}
+.eyebrow{letter-spacing:.22em}
+
+/* ---------- Value strip: clearer scan line ---------- */
+.value-grid>div{padding:24px 16px}
+.value-grid strong{font-size:14.5px;letter-spacing:.01em}
+.value-grid strong::before{content:"";display:block;width:22px;height:3px;border-radius:3px;background:var(--teal);margin:0 auto 10px}
+
+/* ---------- Cards: consistent padding, height and hierarchy ---------- */
+.card{border:1px solid var(--line);box-shadow:var(--shadow-soft);transition:transform .25s,box-shadow .25s}
+.card:hover{box-shadow:var(--shadow)}
+.card-body{padding:24px 24px 26px}
+.card h3{font-size:21px;line-height:1.25}
+.dest-card,.journey-card,.package-card{display:flex;flex-direction:column}
+.dest-card .card-body,.journey-card .card-body{display:flex;flex-direction:column;flex:1}
+.dest-card .card-body>.btn{margin-top:auto;align-self:flex-start}
+.dest-card .card-body p{flex:1}
+.icon-card{padding:28px 24px}
+.icon-card h3{font-size:19px;margin-top:2px}
+.icon-card p{font-size:15.5px;margin:0}
+.featured-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.featured-actions .btn{padding:10px 16px;font-size:14px}
+
+/* Point-by-point lists */
+.package-card ul,.section ul:not(.list){padding-left:0;list-style:none}
+.package-card ul li,.section ul:not(.list) li{position:relative;padding-left:26px;margin:0 0 9px;line-height:1.5}
+.package-card ul li::before,.section ul:not(.list) li::before{content:"";position:absolute;left:2px;top:.5em;width:12px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.footer ul li::before{display:none}
+
+/* Itinerary days */
+.day{border-bottom:1px solid var(--line)}
+
+/* ---------- About ---------- */
+.quote{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.01em}
+#about p:not(.quote){max-width:62ch}
+
+/* ---------- Traveller cards ---------- */
+.traveller{border-color:var(--line);transition:transform .25s,box-shadow .25s}
+.traveller:hover{transform:translateY(-3px);box-shadow:var(--shadow-soft)}
+
+/* ---------- Enquiry section (redesigned) ---------- */
+.contact{align-items:start;gap:clamp(28px,4vw,56px)}
+.contact-intro p{max-width:52ch}
+.enquiry-steps{list-style:none;padding:0;margin:28px 0;counter-reset:step;display:grid;gap:14px}
+.enquiry-steps li{counter-increment:step;display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;padding:0}
+.enquiry-steps li::before{content:counter(step);width:36px;height:36px;border-radius:50%;background:var(--mint);color:var(--teal);font-weight:800;display:grid;place-items:center;position:static;border:0;transform:none}
+.enquiry-steps strong{display:block;color:var(--navy);font-size:16px}
+.enquiry-steps span{display:block;color:var(--muted);font-size:14.5px;line-height:1.5}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;display:grid;gap:16px;box-shadow:var(--shadow-soft)}
+.contact-card .row{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.contact-card .ic{width:40px;height:40px;border-radius:12px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-size:18px}
+.contact-card .lbl{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.contact-card a,.contact-card address{color:var(--navy);font-weight:700;font-style:normal;line-height:1.5}
+.contact-card a:hover{color:var(--teal)}
+.form{padding:clamp(24px,3vw,36px);border:1px solid var(--line);box-shadow:var(--shadow)}
+.form-title{font-size:22px;color:var(--navy);margin:0 0 4px}
+.form-sub{color:var(--muted);font-size:14.5px;margin:0 0 22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.form-grid .full{grid-column:1/-1}
+.form label{font-size:13.5px}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;transition:border-color .2s,box-shadow .2s}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px rgba(11,143,149,.18)}
+.form input[aria-invalid=true]{border-color:#c0392b}
+.form textarea{min-height:110px;resize:vertical}
+.form .btn{width:100%;padding:15px 22px;font-size:16px}
+.form .btn-whatsapp{margin:10px 0 0;width:100%}
+.form-trust{display:flex;flex-wrap:wrap;gap:6px 16px;margin:16px 0 0;padding:0;list-style:none;font-size:13px;color:var(--muted)}
+.form-trust li{padding-left:20px;margin:0}
+.form-trust li::before{width:9px;height:5px;top:.55em;left:3px}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.form-note.error{background:#fdecea;color:#8a1f11}
+
+/* ---------- Footer ---------- */
+.footer address{font-style:normal;color:#c8dcdf}
+.footer h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+
+/* ---------- Focus visibility (accessibility) ---------- */
+a:focus-visible,button:focus-visible,.btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+@media(max-width:760px){
+  body{font-size:16px}
+  .form-grid{grid-template-columns:1fr}
+  .value-grid strong::before{margin:0 auto 8px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover,.traveller:hover{transform:none}}

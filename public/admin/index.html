@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin | Yaanam Routes</title>
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <div id="login" class="login" hidden>
+    <form class="login-card" id="login-form" novalidate>
+      <img src="/images/yaanam-routes-logo.png" alt="" width="72" height="72">
+      <h1>Yaanam Routes</h1>
+      <p class="muted">Sign in to manage destinations, journeys and photos.</p>
+      <label for="login-email">Email</label>
+      <input id="login-email" name="email" type="email" autocomplete="username" required>
+      <label for="login-password">Password</label>
+      <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+      <p class="form-error" id="login-error" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+    </form>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <aside class="sidebar" id="sidebar">
+      <a class="side-brand" href="#/dashboard"><img src="/images/yaanam-routes-logo.png" alt="" width="40" height="40"><span><strong>YAANAM ROUTES</strong><small>Website admin</small></span></a>
+      <nav class="side-nav" aria-label="Admin sections">
+        <a href="#/dashboard" data-nav="dashboard"><span class="i">◎</span>Dashboard</a>
+        <a href="#/enquiries" data-nav="enquiries"><span class="i">✉</span>Enquiries <span class="badge" id="enq-badge" hidden>0</span></a>
+        <div class="side-label">Website</div>
+        <a href="/?edit=1" target="_blank" rel="noopener"><span class="i">✎</span>Edit on the page ↗</a>
+        <a href="#/homepage" data-nav="homepage"><span class="i">⌂</span>Homepage</a>
+        <a href="#/destinations" data-nav="destinations"><span class="i">⌖</span>Destinations</a>
+        <a href="#/packages" data-nav="packages"><span class="i">✦</span>Packages</a>
+        <a href="#/media" data-nav="media"><span class="i">▣</span>Photos</a>
+        <div class="side-label">Settings</div>
+        <a href="#/contact" data-nav="contact"><span class="i">☎</span>Contact details</a>
+        <a href="#/settings" data-nav="settings"><span class="i">⚙</span>Site &amp; SEO</a>
+      </nav>
+      <div class="side-foot">
+        <a class="btn btn-ghost btn-block" href="/" target="_blank" rel="noopener">View website ↗</a>
+        <button class="btn btn-link btn-block" id="logout" type="button">Sign out</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <span class="who" id="who"></span>
+      </header>
+      <div id="view" class="view" tabindex="-1"></div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>

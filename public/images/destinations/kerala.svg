@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9F8F6"/><stop offset="1" stop-color="#0B8F95"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dff4f2"/><stop offset="1" stop-color="#fffaf2"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1280" cy="180" r="95" fill="#fff" opacity=".72"/>
+<path d="M0 610 C240 500 380 560 590 470 C820 370 970 520 1180 430 C1340 365 1460 430 1600 350 L1600 900 L0 900Z" fill="#0B8F95" opacity=".88"/>
+<path d="M0 690 C260 600 450 660 650 570 C850 480 1050 610 1260 520 C1400 460 1510 530 1600 480 L1600 900 L0 900Z" fill="#073B4C" opacity=".48"/>
+<path d="M0 770 C300 700 560 780 820 680 C1100 575 1300 720 1600 610 L1600 900 L0 900Z" fill="#0B8F95" opacity=".45"/>
+<g fill="#fff" opacity=".92">
+ <rect x="110" y="500" width="150" height="105" rx="8"/><path d="M90 500 L185 420 L280 500Z"/>
+ <rect x="1320" y="520" width="160" height="100" rx="8"/><path d="M1290 520 L1400 425 L1510 520Z"/>
+</g>
+<g fill="#073B4C" opacity=".8"><path d="M330 650 l45-120 45 120z"/><path d="M420 650 l55-150 55 150z"/><path d="M1030 650 l55-160 55 160z"/></g>
+<rect y="760" width="1600" height="140" fill="url(#g)" opacity=".72"/>
+<text x="90" y="160" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5" fill="#073B4C">YAANAM ROUTES</text>
+<text x="90" y="250" font-family="Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" fill="#073B4C">KERALA</text>
+<text x="94" y="305" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#17343B">Munnar tea country • backwaters • coastal life</text>
+</svg>

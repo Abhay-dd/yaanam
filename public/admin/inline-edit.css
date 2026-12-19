@@ -1,0 +1,15 @@
+.cms-editable{outline:1.5px dashed rgba(11,143,149,.55);outline-offset:3px;border-radius:4px;cursor:text;transition:outline-color .15s,background .15s}
+.cms-editable:hover{outline-color:#0B8F95;background:rgba(233,248,246,.35)}
+.cms-editable:focus{outline:2px solid #0B8F95;background:rgba(233,248,246,.55)}
+.hero .cms-editable:hover,.hero .cms-editable:focus,.dest-hero .cms-editable:focus,.custom .cms-editable:focus{background:rgba(255,255,255,.12)}
+.cms-changed{outline-color:#e0a100!important;outline-style:solid!important}
+.cms-bar{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:1000;display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#073B4C;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;box-shadow:0 14px 40px rgba(7,59,76,.35);font:600 14px/1.2 "Segoe UI",system-ui,sans-serif;max-width:calc(100% - 24px)}
+.cms-bar strong{font-weight:800}
+.cms-state{color:#c8dcdf;font-weight:500}
+.cms-dot{width:9px;height:9px;border-radius:50%;background:#2fd3c0;box-shadow:0 0 0 4px rgba(47,211,192,.2)}
+.cms-btn{border:0;border-radius:999px;padding:9px 16px;font:inherit;cursor:pointer;text-decoration:none}
+.cms-btn.primary{background:#0B8F95;color:#fff}
+.cms-btn.ghost{background:rgba(255,255,255,.12);color:#fff}
+.cms-btn:disabled{opacity:.45;cursor:default}
+.cms-bar.cms-ok{background:#1f7a4d}.cms-bar.cms-err{background:#8a1f11}
+@media(max-width:760px){.cms-bar{border-radius:18px;bottom:10px}.cms-state{flex-basis:100%;order:3}}

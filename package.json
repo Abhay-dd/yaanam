@@ -1,0 +1,31 @@
+{
+  "name": "yaanam-routes",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Yaanam Routes website: server-rendered pages, MongoDB Atlas content, Cloudinary media and an admin dashboard.",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "preview": "node scripts/preview.js",
+    "check": "node scripts/check-connections.js",
+    "seed": "node scripts/seed.js",
+    "hash-password": "node scripts/hash-password.js",
+    "test": "node --test tests/",
+    "cleanup-images": "node scripts/cleanup-cloudinary.js",
+    "set-password": "node scripts/hash-password.js --write"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.5.1",
+    "compression": "^1.7.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mongoose": "^9.13.4",
+    "multer": "^2.0.2"
+  }
+}

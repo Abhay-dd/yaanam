@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120">
+<rect width="420" height="120" fill="none"/>
+<circle cx="48" cy="60" r="38" fill="#0B8F95"/>
+<path d="M30 80V40h12l14 20V40h10v40H54L40 59v21Z" fill="#fff"/>
+<text x="105" y="56" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#073B4C">YAANAM ROUTES</text>
+<text x="105" y="84" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#65777C">A Route to Remember</text>
+</svg>
