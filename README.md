@@ -147,3 +147,14 @@ All existing URLs keep working (`/destinations/kerala.html`, `/packages/kerala-1
 - Admin sessions: HttpOnly, SameSite=Strict, Secure (in production) signed cookies; 8 login attempts per 15 min per IP.
 - All admin write requests require a custom header (CSRF protection); uploads are limited to images ≤ 15 MB.
 - All content is HTML-escaped when rendered; a strict Content-Security-Policy is sent on every page.
+
+## Deploying on Vercel
+
+`vercel.json` and `api/index.js` are already set up: files in `public/` are served by Vercel's CDN and every other path runs the Express app as a serverless function.
+
+1. Import the GitHub repo in Vercel (Framework preset: **Other**; leave the build command and output settings as they are).
+2. In **Settings → Environment Variables**, add every variable from your `.env`:
+   `MONGODB_URI`, `MONGODB_DB_NAME`, `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`, `CLOUDINARY_FOLDER`, `ADMIN_EMAIL`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET`, plus
+   `NODE_ENV=production`, `TRUST_PROXY=1` and `SITE_URL=https://<your-domain>`.
+3. In MongoDB Atlas → **Network Access**, allow `0.0.0.0/0`: Vercel has no fixed IP address.
+4. Redeploy (Deployments → ⋯ → Redeploy). Changes to environment variables only apply after a redeploy.
