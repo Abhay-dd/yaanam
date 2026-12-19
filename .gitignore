@@ -13,3 +13,4 @@ _legacy/
 
 # Vercel env import file (contains secrets)
 vercel-env.txt
+render-env.txt
