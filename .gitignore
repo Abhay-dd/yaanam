@@ -10,3 +10,6 @@ npm-debug.log*
 
 # Legacy offline build (48 MB of base64 assets). Kept locally for reference only.
 _legacy/
+
+# Vercel env import file (contains secrets)
+vercel-env.txt
